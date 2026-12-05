@@ -17,6 +17,6 @@ I build and evaluate production AI systems for enterprise workflows: agentic sys
 - Research in scheduling, healthcare operations, and risk prediction (EJOR, Medical Care, IISE)
 
 ### Current focus
-Post-training and evaluation of tool-using agents — grader design, accuracy measurement, and cost per finished task. See [agent-eval-harness](https://github.com/deepakagrawal/agent-eval-harness).
+Building and evaluating production LLM agents for enterprise workflows — grader design, accuracy measurement, and cost per finished task. See [agent-eval-harness](https://github.com/deepakagrawal/agent-eval-harness).
 
 📫 [LinkedIn](https://www.linkedin.com/in/deepakagrawal143)
